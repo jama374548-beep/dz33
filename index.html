@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="text" id="taskInput" placeholder="Введите задачу">
+
+<button onclick="addTask()">Добавить</button>
+
+<select id="filter" onchange="renderTasks()">
+    <option value="all">Все</option>
+    <option value="completed">Сделанные</option>
+    <option value="notCompleted">Не сделанные</option>
+</select>
+
+<div id="taskList"></div>
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
